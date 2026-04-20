@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Костел Рождества Пресвятой Девы Марии | Каменка (Мангейм)</title>
+    <title>Костел Різдва Пресвятої Діви Марії | Кам'янка (Мангейм)</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
@@ -38,23 +38,20 @@
             transition: all 0.3s ease-in-out;
         }
     </style>
-    <!-- Chosen Palette: Warm Neutrals & Historical Stone. Background: #f7f5f0 (Light Parchment), Text: #2d2a26 (Dark Charcoal), Accents: #6b6255 (Aged Stone), #a89f91 (Dusty Sand). -->
-    <!-- Application Structure Plan: The SPA is structured as a historical dashboard. It uses a vertical flow suitable for storytelling. 1. Introduction sets the context. 2. Interactive Timeline (History) allows user-paced exploration of key events. 3. Demographics (Data) uses a chart to visualize the rise and fall of the colony. 4. Architecture Explorer allows interaction with the physical structure's remains. 5. Archival Resources provides the requested links for further research and historical photos. This non-linear exploration keeps users engaged with historical data. -->
-    <!-- Visualization & Content Choices: 1. Population Growth -> Goal: Show the demographic trajectory -> Viz: Line Chart (Chart.js on Canvas) -> Interaction: Hover tooltips -> Justification: Best for time-series data -> Library: Chart.js. 2. Architectural Features -> Goal: Explain the physical structure -> Viz: Interactive Text Cards & Canvas Sketch -> Interaction: Click to reveal details -> Justification: Overcomes lack of real photos, engages user to discover -> Library: Vanilla JS + Canvas API. -->
-    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
 </head>
 <body class="antialiased">
 
     <nav class="bg-[#4a443b] text-[#f7f5f0] sticky top-0 z-50 shadow-md">
         <div class="max-w-6xl mx-auto px-4">
             <div class="flex justify-between items-center h-16">
-                <div class="font-bold text-xl tracking-wider">МАНГЕЙМ / КАМЕНКА</div>
-                <div class="hidden md:flex space-x-6">
-                    <a href="#intro" class="hover:text-[#a89f91] smooth-transition">Введение</a>
-                    <a href="#timeline" class="hover:text-[#a89f91] smooth-transition">Хронология</a>
-                    <a href="#demographics" class="hover:text-[#a89f91] smooth-transition">Демография</a>
-                    <a href="#architecture" class="hover:text-[#a89f91] smooth-transition">Архитектура</a>
-                    <a href="#resources" class="hover:text-[#a89f91] smooth-transition">Архивы</a>
+                <div class="font-bold text-xl tracking-wider">МАНГЕЙМ / КАМ'ЯНКА</div>
+                <div class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#intro" class="hover:text-[#a89f91] smooth-transition">Вступ</a>
+                    <a href="#timeline" class="hover:text-[#a89f91] smooth-transition">Хронологія</a>
+                    <a href="#demographics" class="hover:text-[#a89f91] smooth-transition">Демографія</a>
+                    <a href="#architecture" class="hover:text-[#a89f91] smooth-transition">Архітектура</a>
+                    <a href="#roadmap" class="text-[#e5e0d8] hover:text-white smooth-transition">План дій</a>
+                    <a href="#donate" class="bg-[#8a7b66] px-3 py-1 rounded hover:bg-[#6b6255] smooth-transition">Допомогти</a>
                 </div>
             </div>
         </div>
@@ -63,37 +60,36 @@
     <main class="max-w-6xl mx-auto px-4 py-8 space-y-16">
 
         <section id="intro" class="mt-8 text-center">
-            <h1 class="text-4xl md:text-5xl font-extrabold text-[#2d2a26] mb-4">Костел Рождества Пресвятой Девы Марии</h1>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-[#2d2a26] mb-4">Костел Різдва Пресвятої Діви Марії</h1>
             <p class="text-xl text-[#6b6255] max-w-3xl mx-auto leading-relaxed">
-                Интерактивное исследование исторического наследия немецкой колонии Мангейм (ныне село Каменка, Одесская область).
+                Інтерактивне дослідження та план порятунку історичної спадщини німецької колонії Мангейм (нині село Кам'янка, Одеська область).
             </p>
             <div class="mt-8 p-6 bg-[#eaeadf] rounded-xl text-left border-l-4 border-[#6b6255] shadow-sm">
                 <p class="text-lg">
-                    <strong>О разделе:</strong> Данный модуль представляет собой сводный историко-архитектурный анализ. Здесь вы найдете данные об основании колонии, этапах строительства величественного неоготического храма, демографических изменениях и текущем состоянии объекта. Для удобства данные представлены в виде интерактивных графиков и навигационных панелей.
+                    <strong>Про ініціативу:</strong> Цей ресурс створено для привернення уваги до унікальної неоготичної пам'ятки півдня України. Якщо не зупинити руйнування зараз, через 5-10 років ми втратимо цю будівлю назавжди. Наша мета — зберегти історію та законсервувати руїни для майбутніх поколінь.
                 </p>
             </div>
         </section>
 
         <section id="timeline" class="bg-white rounded-2xl shadow-sm p-6 md:p-10 border border-[#e5e0d8]">
-            <h2 class="text-3xl font-bold mb-6 text-center">Интерактивная Хронология</h2>
+            <h2 class="text-3xl font-bold mb-6 text-center">Інтерактивна Хронологія</h2>
             <p class="text-center text-[#6b6255] mb-8 max-w-2xl mx-auto">
-                <strong>О разделе:</strong> Исследуйте ключевые вехи в истории костела и поселения. Нажимайте на даты, чтобы узнать, как менялась судьба Мангейма от его основания до наших дней.
+                Дослідіть ключові віхи в історії костелу та поселення. Натискайте на дати, щоб дізнатися, як змінювалася доля Мангейма.
             </p>
             
             <div class="flex flex-col md:flex-row gap-8">
-                <div class="md:w-1/3 flex flex-col space-y-2" id="timeline-buttons">
-                </div>
+                <div class="md:w-1/3 flex flex-col space-y-2" id="timeline-buttons"></div>
                 <div class="md:w-2/3 bg-[#f7f5f0] p-6 rounded-xl border border-[#d1cbc1] min-h-[250px] flex flex-col justify-center smooth-transition" id="timeline-content">
-                    <h3 class="text-2xl font-bold text-[#4a443b] mb-4" id="tl-title">Выберите период</h3>
-                    <p class="text-lg text-[#2d2a26] leading-relaxed" id="tl-desc">Нажмите на одну из дат слева, чтобы открыть историческую справку.</p>
+                    <h3 class="text-2xl font-bold text-[#4a443b] mb-4" id="tl-title">Оберіть період</h3>
+                    <p class="text-lg text-[#2d2a26] leading-relaxed" id="tl-desc">Натисніть на одну з дат ліворуч, щоб відкрити історичну довідку.</p>
                 </div>
             </div>
         </section>
 
         <section id="demographics" class="bg-white rounded-2xl shadow-sm p-6 md:p-10 border border-[#e5e0d8]">
-            <h2 class="text-3xl font-bold mb-6 text-center">Демография колонии Мангейм</h2>
+            <h2 class="text-3xl font-bold mb-6 text-center">Демографія колонії Мангейм</h2>
             <p class="text-center text-[#6b6255] mb-8 max-w-2xl mx-auto">
-                <strong>О разделе:</strong> График иллюстрирует рост населения немецкой католической колонии с момента ее основания в начале 19 века до трагических событий середины 20 века. Наведите курсор на точки графика для получения точных цифр.
+                Графік ілюструє зростання населення німецької католицької колонії з моменту її заснування до трагічних подій середини 20 століття. Наведіть курсор на точки графіка для отримання точних цифр.
             </p>
             
             <div class="chart-container">
@@ -101,74 +97,136 @@
             </div>
             
             <div class="mt-6 text-sm text-[#6b6255] text-center">
-                *Данные являются исторической реконструкцией на основе переписей населения Кучурганского округа. Резкое падение в 1944 году связано с депортацией немецкого населения.
+                *Дані є історичною реконструкцією на основі переписів населення Кучурганського округу. Різке падіння у 1944 році пов'язане з депортацією німецького населення.
             </div>
         </section>
 
         <section id="architecture" class="bg-[#4a443b] text-[#f7f5f0] rounded-2xl shadow-lg p-6 md:p-10">
-            <h2 class="text-3xl font-bold mb-6 text-center">Архитектурный Анализ Руин</h2>
+            <h2 class="text-3xl font-bold mb-6 text-center">Архітектурний Аналіз Руїн</h2>
             <p class="text-center text-[#d1cbc1] mb-8 max-w-2xl mx-auto">
-                <strong>О разделе:</strong> Несмотря на то, что костел разрушен, его остов позволяет реконструировать первоначальный облик. Взаимодействуйте с элементами ниже, чтобы изучить архитектурные особенности неоготического стиля здания.
+                Незважаючи на те, що костел зруйнований, його кістяк дозволяє реконструювати первісний вигляд. Взаємодійте з елементами нижче, щоб вивчити особливості неоготичного стилю.
             </p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
                 <div>
                     <canvas id="archCanvas" class="canvas-drawing shadow-inner"></canvas>
-                    <p class="text-center text-sm text-[#a89f91] mt-2">Абстрактная схема структуры неоготического храма</p>
+                    <p class="text-center text-sm text-[#a89f91] mt-2">Абстрактна схема структури храму</p>
                 </div>
                 <div class="space-y-4">
-                    <div class="bg-[#6b6255] p-4 rounded-lg cursor-pointer hover:bg-[#a89f91] smooth-transition text-white" onclick="updateArch('Стрельчатые окна', 'Характерная черта готики и неоготики. Окна костела в Мангейме имели вытянутую форму, завершающуюся острым углом, что визуально устремляло здание ввысь и обеспечивало хорошую освещенность нефа.')">
-                        <div class="font-bold text-lg">&#9654; Стрельчатые окна</div>
+                    <div class="bg-[#6b6255] p-4 rounded-lg cursor-pointer hover:bg-[#a89f91] smooth-transition text-white" onclick="updateArch('Стрілчасті вікна', 'Характерна риса готики та неоготики. Вікна костелу в Мангеймі мали витягнуту форму, що завершувалася гострим кутом. Це візуально спрямовувало будівлю у височінь і забезпечувало гарне освітлення нефа.')">
+                        <div class="font-bold text-lg">&#9654; Стрілчасті вікна</div>
                     </div>
-                    <div class="bg-[#6b6255] p-4 rounded-lg cursor-pointer hover:bg-[#a89f91] smooth-transition text-white" onclick="updateArch('Трехнефная базилика', 'Внутреннее пространство было разделено высокими колоннами на три части (нефа). Главный неф был шире и выше боковых, создавая величественный объем внутри храма.')">
-                        <div class="font-bold text-lg">&#9654; Трехнефная базилика</div>
+                    <div class="bg-[#6b6255] p-4 rounded-lg cursor-pointer hover:bg-[#a89f91] smooth-transition text-white" onclick="updateArch('Трьомнефова базиліка', 'Внутрішній простір був розділений високими колонами на три частини (нефи). Головний неф був ширшим і вищим за бічні, створюючи величний об\'єм всередині храму.')">
+                        <div class="font-bold text-lg">&#9654; Трьомнефова базиліка</div>
                     </div>
-                    <div class="bg-[#6b6255] p-4 rounded-lg cursor-pointer hover:bg-[#a89f91] smooth-transition text-white" onclick="updateArch('Материал: Ракушечник', 'Здание было построено из местного камня-ракушечника (известняка). Этот материал легко поддается обработке, но подвержен эрозии, что объясняет текущее состояние руин после снятия крыши.')">
-                        <div class="font-bold text-lg">&#9654; Материал: Ракушечник</div>
+                    <div class="bg-[#6b6255] p-4 rounded-lg cursor-pointer hover:bg-[#a89f91] smooth-transition text-white" onclick="updateArch('Матеріал: Вапняк (Ракушняк)', 'Будівлю звели з місцевого каменю-ракушняка. Цей матеріал легко піддається обробці, але дуже вразливий до ерозії. Саме тому коріння дерев і волога так швидко руйнують стіни після втрати даху.')">
+                        <div class="font-bold text-lg">&#9654; Матеріал: Вапняк</div>
                     </div>
                 </div>
             </div>
             
             <div id="arch-details" class="mt-8 p-6 bg-[#2d2a26] rounded-xl border border-[#6b6255] min-h-[120px]">
-                <h4 class="text-xl font-bold text-[#f7f5f0] mb-2">Выберите элемент архитектуры</h4>
-                <p class="text-[#d1cbc1]">Нажмите на одну из кнопок выше, чтобы прочитать детальное описание конструктивных особенностей костела.</p>
+                <h4 class="text-xl font-bold text-[#f7f5f0] mb-2">Оберіть елемент архітектури</h4>
+                <p class="text-[#d1cbc1]">Натисніть на одну з кнопок вище, щоб прочитати детальний опис конструктивних особливостей костелу.</p>
             </div>
         </section>
 
+        <section id="roadmap" class="bg-[#eaeadf] rounded-2xl shadow-sm p-6 md:p-10 border border-[#d1cbc1]">
+            <h2 class="text-3xl font-bold mb-6 text-center text-[#2d2a26]">План порятунку костелу (Roadmap)</h2>
+            <p class="text-center text-[#6b6255] mb-10 max-w-2xl mx-auto">
+                Ми діємо поступово. Від найпростіших кроків з прибирання до складних інженерних рішень із консервації будівлі.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-[#8a7b66] relative">
+                    <div class="absolute -top-4 left-6 bg-[#8a7b66] text-white text-sm font-bold px-3 py-1 rounded-full">Крок 1 (MVP)</div>
+                    <h3 class="text-xl font-bold mt-2 mb-3">Прибирання та Інформування</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-[#4a443b] mb-4">
+                        <li>Волонтерський суботник (вивіз сміття).</li>
+                        <li>Видалення самосіву (дерев), що руйнують кладку стін.</li>
+                        <li>Встановлення інформаційної таблички з QR-кодом.</li>
+                    </ul>
+                    <div class="text-sm font-bold text-[#6b6255] bg-[#f7f5f0] p-2 rounded text-center">Орієнтовний бюджет: ~10 000 грн</div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-[#6b6255] relative opacity-80">
+                    <div class="absolute -top-4 left-6 bg-[#6b6255] text-white text-sm font-bold px-3 py-1 rounded-full">Крок 2</div>
+                    <h3 class="text-xl font-bold mt-2 mb-3">Протиаварійні роботи</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-[#4a443b] mb-4">
+                        <li>Технічне обстеження інженером-реставратором.</li>
+                        <li>Накриття гребенів стін від опадів.</li>
+                        <li>Зміцнення несучих віконних арок для запобігання обвалу.</li>
+                    </ul>
+                    <div class="text-sm font-bold text-[#6b6255] bg-[#f7f5f0] p-2 rounded text-center">Орієнтовний бюджет: ~50 000 грн</div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border-t-4 border-[#4a443b] relative opacity-60">
+                    <div class="absolute -top-4 left-6 bg-[#4a443b] text-white text-sm font-bold px-3 py-1 rounded-full">Крок 3</div>
+                    <h3 class="text-xl font-bold mt-2 mb-3">Проєкт Консервації</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-[#4a443b] mb-4">
+                        <li>Створення офіційної проєктної документації.</li>
+                        <li>Залучення міжнародних фондів та грантів.</li>
+                        <li>Перетворення об'єкта на безпечну туристичну локацію.</li>
+                    </ul>
+                    <div class="text-sm font-bold text-[#6b6255] bg-[#f7f5f0] p-2 rounded text-center">Бюджет: Уточнюється</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="donate" class="bg-white rounded-2xl shadow-sm p-6 md:p-10 border border-[#e5e0d8] text-center">
+            <h2 class="text-3xl font-bold mb-4 text-[#2d2a26]">Долучіться до збереження історії</h2>
+            <p class="text-lg text-[#6b6255] mb-8 max-w-2xl mx-auto">
+                Цей проєкт існує завдяки небайдужим людям. Ви можете допомогти фінансово на першочергові потреби (інвентар, таблички) або долучитися руками під час суботників.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#" class="w-full sm:w-auto bg-[#000000] text-white font-bold py-4 px-8 rounded-xl hover:bg-gray-800 smooth-transition flex items-center justify-center gap-2 shadow-lg">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    Підтримати гривнею (Банка)
+                </a>
+                
+                <a href="#" class="w-full sm:w-auto bg-[#8a7b66] text-white font-bold py-4 px-8 rounded-xl hover:bg-[#6b6255] smooth-transition flex items-center justify-center gap-2 shadow-lg">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    Стати волонтером
+                </a>
+            </div>
+            <p class="mt-4 text-xs text-[#a89f91]">Всі зібрані кошти підуть на закупівлю інвентарю для прибирання та виготовлення інфо-табличок. Звітність буде публічною.</p>
+        </section>
+
         <section id="resources" class="bg-white rounded-2xl shadow-sm p-6 md:p-10 border border-[#e5e0d8] mb-12">
-            <h2 class="text-3xl font-bold mb-6 text-center text-[#2d2a26]">Архивы и Древние Фотографии</h2>
+            <h2 class="text-3xl font-bold mb-6 text-center text-[#2d2a26]">Архіви та Старовинні Фотографії</h2>
             <p class="text-center text-[#6b6255] mb-8 max-w-3xl mx-auto">
-                <strong>О разделе:</strong> По вашему запросу о поиске "древних фото" и дополнительной информации. Оригинальные фотографии костела до его разрушения редки. Ниже представлены рекомендации и ссылки, где следует проводить дальнейший поиск визуальных и документальных источников по колонии Мангейм.
+                Оригінальні фотографії костелу до його руйнування є рідкістю. Нижче подані рекомендації та посилання, де варто проводити подальший пошук візуальних і документальних джерел.
             </p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div class="p-6 bg-[#f7f5f0] rounded-xl border-l-4 border-[#8a7b66]">
-                    <h3 class="text-xl font-bold mb-3 text-[#4a443b]">Где искать фото (Рекомендации):</h3>
+                    <h3 class="text-xl font-bold mb-3 text-[#4a443b]">Де шукати фотографії:</h3>
                     <ul class="list-disc pl-5 space-y-2 text-[#2d2a26]">
-                        <li><strong>Государственный архив Одесской области (ГАОО):</strong> Фонды управления иностранных поселенцев Южного края России. Там хранятся метрические книги и описи имущества.</li>
-                        <li><strong>Сайты исследователей немцев Причерноморья:</strong> Сообщества потомков колонистов часто публикуют оцифрованные фото из личных архивов (см. ссылки справа).</li>
-                        <li><strong>Немецкие федеральные архивы (Bundesarchiv):</strong> Документы периода Второй мировой войны (EWZ-записи), часто содержащие фотографии поселений.</li>
+                        <li><strong>Державний архів Одеської області (ДАОО):</strong> Фонди управління іноземних поселенців Південного краю. Там зберігаються метричні книги та описи майна.</li>
+                        <li><strong>Сайти дослідників німців Причорномор'я:</strong> Спільноти нащадків колоністів часто публікують оцифровані фото з особистих архівів.</li>
+                        <li><strong>Німецькі федеральні архіви (Bundesarchiv):</strong> Документи періоду Другої світової війни (EWZ-записи), що часто містять фотографії поселень.</li>
                     </ul>
                 </div>
                 
                 <div class="p-6 bg-[#f7f5f0] rounded-xl border-l-4 border-[#8a7b66]">
-                    <h3 class="text-xl font-bold mb-3 text-[#4a443b]">Полезные ссылки для исследования:</h3>
+                    <h3 class="text-xl font-bold mb-3 text-[#4a443b]">Корисні ресурси:</h3>
                     <div class="space-y-4">
                         <a href="https://www.blackseagr.org/" target="_blank" class="block p-3 bg-white border border-[#d1cbc1] rounded-lg hover:bg-[#eaeadf] smooth-transition text-[#2d2a26] font-semibold">
-                            &#128270; Black Sea German Research (BSGR) <span class="block text-sm font-normal text-[#6b6255] mt-1">Крупнейшая база данных по немцам Причерноморья.</span>
+                            &#128270; Black Sea German Research (BSGR) <span class="block text-sm font-normal text-[#6b6255] mt-1">Найбільша база даних щодо німців Причорномор'я.</span>
                         </a>
                         <a href="https://library.ndsu.edu/grhc/" target="_blank" class="block p-3 bg-white border border-[#d1cbc1] rounded-lg hover:bg-[#eaeadf] smooth-transition text-[#2d2a26] font-semibold">
-                            &#128214; NDSU: Germans from Russia Heritage Collection <span class="block text-sm font-normal text-[#6b6255] mt-1">Архив фотографий и воспоминаний. Ищите "Mannheim Kutschurgan".</span>
+                            &#128214; NDSU: Germans from Russia Heritage Collection <span class="block text-sm font-normal text-[#6b6255] mt-1">Архів фотографій та спогадів. Шукайте "Mannheim Kutschurgan".</span>
                         </a>
                         <a href="https://germans-from-russia.com/" target="_blank" class="block p-3 bg-white border border-[#d1cbc1] rounded-lg hover:bg-[#eaeadf] smooth-transition text-[#2d2a26] font-semibold">
-                            &#127963; Germans from Russia Settlement Locations <span class="block text-sm font-normal text-[#6b6255] mt-1">Карты и исторические справки по колониям.</span>
+                            &#127963; Germans from Russia Settlement Locations <span class="block text-sm font-normal text-[#6b6255] mt-1">Карти та історичні довідки щодо колоній.</span>
                         </a>
                     </div>
                 </div>
             </div>
             
             <div class="mt-8 text-center text-[#6b6255] text-sm">
-                *Примечание: Прямые старинные фотографии здания до 1930 года защищены авторским правом архивов. Мы настоятельно рекомендуем использовать приведенные выше порталы для легального и глубокого исторического поиска.
+                *Примітка: Прямі старовинні фотографії будівлі до 1930 року захищені авторським правом архівів. Ми наполегливо рекомендуємо використовувати наведені вище портали для легального дослідження.
             </div>
         </section>
 
@@ -176,18 +234,18 @@
 
     <footer class="bg-[#2d2a26] text-[#a89f91] py-8 text-center">
         <div class="max-w-6xl mx-auto px-4">
-            <p>&copy; Интерактивный исторический отчет: Каменка (Мангейм). Создано на основе открытых архитектурных и исторических данных.</p>
+            <p>&copy; 2026 Інтерактивний історичний звіт: Кам'янка (Мангейм). Створено на основі відкритих даних з метою збереження спадщини.</p>
         </div>
     </footer>
 
     <script>
         const timelineData = [
-            { year: "1808", title: "Основание колонии", desc: "Колония Мангейм основана немецкими переселенцами-католиками из Эльзаса, Бадена и Пфальца в Кучурганском колонистском округе." },
-            { year: "1850", title: "Строительство костела", desc: "Завершено строительство величественного каменного костела Рождества Пресвятой Девы Марии в неоготическом стиле. Он стал духовным центром поселения." },
-            { year: "1890-e", title: "Расцвет колонии", desc: "Мангейм становится богатым сельскохозяйственным центром. Работают школы, мастерские, население активно растет." },
-            { year: "1935", title: "Закрытие храма", desc: "Советская власть закрывает костел. Снимаются кресты, здание конфискуется и превращается в хозяйственное помещение (склад)." },
-            { year: "1944", title: "Депортация", desc: "Весной 1944 года немецкое население отступает вместе с немецкой армией, а оставшиеся депортируются советской властью. Село переименовано в Каменку." },
-            { year: "Наши дни", title: "Исторические руины", desc: "Крыша храма давно обрушилась, но массивные каменные стены, колонны и стрельчатые арки всё еще стоят, привлекая фотографов и туристов." }
+            { year: "1808", title: "Заснування колонії", desc: "Колонія Мангейм заснована німецькими переселенцями-католиками з Ельзасу, Бадена та Пфальца в Кучурганському колоністському окрузі." },
+            { year: "1850", title: "Будівництво костелу", desc: "Завершено будівництво величного кам'яного костелу Різдва Пресвятої Діви Марії у неоготичному стилі. Він став духовним центром поселення." },
+            { year: "1890-ті", title: "Розквіт колонії", desc: "Мангейм стає заможним сільськогосподарським центром. Працюють школи, майстерні, населення активно зростає." },
+            { year: "1935", title: "Закриття храму", desc: "Радянська влада закриває костел. Знімаються хрести, будівлю конфіскують і перетворюють на господарське приміщення (склад)." },
+            { year: "1944", title: "Депортація", desc: "Навесні 1944 року німецьке населення відступає разом із німецькою армією, а тих, хто залишився, депортує радянська влада. Село перейменовують на Кам'янку." },
+            { year: "Наші дні", title: "Історичні руїни", desc: "Дах храму давно обвалився, але масивні кам'яні стіни, колони та стрілчасті арки досі стоять, привертаючи увагу туристів." }
         ];
 
         const timelineButtonsContainer = document.getElementById('timeline-buttons');
@@ -230,7 +288,7 @@
         const chartData = {
             labels: ['1810', '1859', '1890', '1915', '1926', '1943', '1945'],
             datasets: [{
-                label: 'Численность населения (чел.)',
+                label: 'Кількість населення (осіб)',
                 data: [450, 1321, 1850, 2200, 1980, 2500, 0],
                 borderColor: '#4a443b',
                 backgroundColor: 'rgba(138, 123, 102, 0.2)',
@@ -263,8 +321,8 @@
                             label: function(context) {
                                 let label = context.dataset.label || '';
                                 if (label) { label += ': '; }
-                                if (context.parsed.y !== null) { label += context.parsed.y + ' чел.'; }
-                                if (context.parsed.x === 6) { label += ' (Депортация)'; }
+                                if (context.parsed.y !== null) { label += context.parsed.y + ' осіб'; }
+                                if (context.parsed.x === 6) { label += ' (Депортація)'; }
                                 return label;
                             }
                         }
@@ -275,12 +333,12 @@
                         beginAtZero: true,
                         grid: { color: '#e5e0d8' },
                         ticks: { color: '#6b6255', font: { size: 12 } },
-                        title: { display: true, text: 'Человек', color: '#4a443b', font: { weight: 'bold' } }
+                        title: { display: true, text: 'Осіб', color: '#4a443b', font: { weight: 'bold' } }
                     },
                     x: {
                         grid: { display: false },
                         ticks: { color: '#6b6255', font: { size: 12 } },
-                        title: { display: true, text: 'Год', color: '#4a443b', font: { weight: 'bold' } }
+                        title: { display: true, text: 'Рік', color: '#4a443b', font: { weight: 'bold' } }
                     }
                 }
             }
@@ -334,7 +392,7 @@
             actx.lineTo(w*0.8, h);
             actx.stroke();
 
-            if(feature === 'Стрельчатые окна') {
+            if(feature === 'Стрілчасті вікна') {
                 actx.fillStyle = 'rgba(255, 255, 255, 0.5)';
                 actx.strokeStyle = '#ffffff';
                 actx.lineWidth = 3;
@@ -350,13 +408,13 @@
                     actx.fill();
                     actx.stroke();
                 }
-            } else if (feature === 'Трехнефная базилика') {
+            } else if (feature === 'Трьомнефова базиліка') {
                 actx.fillStyle = 'rgba(107, 98, 85, 0.4)';
                 actx.fillRect(w*0.3, h*0.4, w*0.4, h*0.6); 
                 actx.fillStyle = 'rgba(168, 159, 145, 0.4)';
                 actx.fillRect(w*0.2, h*0.6, w*0.1, h*0.4); 
                 actx.fillRect(w*0.7, h*0.6, w*0.1, h*0.4); 
-            } else if (feature === 'Материал: Ракушечник') {
+            } else if (feature === 'Матеріал: Вапняк (Ракушняк)') {
                 actx.fillStyle = '#d1cbc1';
                 for(let i=0; i<50; i++) {
                     actx.fillRect(w*0.2 + Math.random()*(w*0.6), h*0.4 + Math.random()*(h*0.6), 8, 4);
